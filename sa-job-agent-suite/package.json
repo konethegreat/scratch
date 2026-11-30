@@ -38,10 +38,10 @@
     "dist:linux": "npm run build:client && electron-builder --linux"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.12.0",
+    "@anthropic-ai/sdk": "^1.14.0",
     "@sajas/core": "*",
     "cors": "^2.8.5",
-    "dotenv": "^18.0.9",
+    "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "playwright": "^1.65.1",
     "uuid": "^14.0.3"
@@ -49,7 +49,7 @@
   "devDependencies": {
     "axe-core": "^4.14.1",
     "concurrently": "^10.0.7",
-    "electron": "^45.4.1",
+    "electron": "^45.5.0",
     "electron-builder": "^26.15.3",
     "esbuild": "^0.28.2",
     "jszip": "^3.10.2",

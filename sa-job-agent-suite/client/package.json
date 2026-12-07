@@ -16,7 +16,7 @@
   "dependencies": {
     "@sajas/core": "*",
     "@tesseract.js-data/eng": "^1.0.0",
-    "lucide-react": "^1.77.0",
+    "lucide-react": "^1.87.0",
     "mammoth": "^1.13.0",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.5.438",
@@ -25,10 +25,10 @@
     "tesseract.js": "^7.0.0"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "jszip": "^3.10.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.1"
   }
 }

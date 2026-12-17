@@ -1,5 +1,5 @@
-> **SUPERSEDED.** This roadmap is replaced by [`docs/superpowers/specs/2026-10-24-sa-jas-v2-master-plan.md`](docs/superpowers/specs/2026-10-24-sa-jas-v2-master-plan.md).
-> The B1 (licence-key store) and B2 (hosted managed-key tier) phases are **dropped**, along with the licensing, payments and managed-key material that depends on them (the master plan lists B3 as superseded too): the hosted version is free and bring-your-own-key, so users supply their own Anthropic key. The text below is kept for history only.
+> **HISTORICAL (SUPERSEDED).** This roadmap is kept for historical reference only. It is replaced by the master plan at [`docs/superpowers/specs/2026-10-24-sa-jas-v2-master-plan.md`](docs/superpowers/specs/2026-10-24-sa-jas-v2-master-plan.md) and the ordered task index in [`docs/agentos/TASKS.md`](docs/agentos/TASKS.md).
+> The B1 (licence-key store) and B2 (hosted managed-key tier) phases are **dropped**, along with the licensing, payments and managed-key material that depends on them (the master plan lists B3 as superseded too): the hosted version is free and bring-your-own-key, so users supply their own Anthropic key.
 
 # SA-JAS Roadmap — From Local Tool to One-of-a-Kind Product
 

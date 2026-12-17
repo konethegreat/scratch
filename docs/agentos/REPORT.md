@@ -6,6 +6,7 @@ One line per merged pull request, newest at the bottom.
 - 2026-11-24: docs (TASK-313): audited master plan, all 16 specs under docs/superpowers/specs/, README.md, PUBLICATION.md, and ROADMAP.md; recorded workstream inventory (open, done, superseded) in REPORT.md and shared memory; ticked Phase 1 Research in docs/TASKS.md and docs/agentos/TASKS.md; verified with npm test and check-secrets.mjs.
 - 2026-11-24: docs (t_bf90ed3c): updated docs/agentos/TASKS.md and docs/TASKS.md as the ordered index with defining spec paths and matching docs/agentos/PHASES.md and docs/PHASES.md headings covering all open workstreams (Phases 1-7), ticked Phase 1 task 2, and verified with npm test and check-secrets.mjs.
 - 2026-11-26: docs (t_8057da57): added the ordered Phase 1-7 task index with defining spec paths and ticked Phase 1 task 2 to docs/TASKS.md and docs/agentos/TASKS.md on docs/phase1-ordered-index (PR #53); verified with npm test and check-secrets.mjs.
+- 2026-12-17: docs (TASK-487): reviewed docs/PHASES.md, docs/TASKS.md, and docs/agentos alignment (all Phase 1-7 headings and task lists match, zero secrets/.env content, zero em/en dashes), ticked Phase 1 Review in docs/TASKS.md and docs/agentos/TASKS.md; verified with npm test, tools/*.test.mjs, and check-secrets.mjs --all.
 
 ## Workstream Inventory (2026-11-24, TASK-313)
 

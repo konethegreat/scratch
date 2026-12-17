@@ -56,7 +56,8 @@
     "wait-on": "^9.5.1"
   },
   "overrides": {
-    "@electron/get": "^5.1.0"
+    "@electron/get": "^5.1.0",
+    "tar": "^8.1.9"
   },
   "build": {
     "appId": "com.sajas.app",

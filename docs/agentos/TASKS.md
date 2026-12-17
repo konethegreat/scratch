@@ -4,13 +4,17 @@ The canonical copy of this document is docs/TASKS.md; this file mirrors it for
 agents that look under docs/agentos first. Change both in the same pull
 request.
 
+How to pick the next task: take the first unchecked task (`- [ ]`) in the
+earliest incomplete phase. Do not start tasks from later phases while an
+earlier phase still has unchecked items.
+
 ## Phase 1: One ordered index for agents and contributors
 
 - [x] Research: read the master plan, every spec under docs/superpowers/specs/, README.md, PUBLICATION.md, and ROADMAP.md, and list which workstreams are open, done, or superseded. (Spec: `docs/superpowers/specs/2026-10-24-sa-jas-v2-master-plan.md`, `docs/agentos/REPORT.md` Workstream Inventory)
 - [x] Write docs/agentos/TASKS.md as the ordered index, each task naming the spec path that defines it, and the matching docs/agentos/PHASES.md headings. (Spec: `docs/superpowers/specs/2026-10-24-sa-jas-v2-master-plan.md`, `docs/PHASES.md`)
 - [ ] Link docs/agentos from README.md in one line next to the roadmap mention, and mark ROADMAP.md as historical with a pointer to the master plan. (Spec: `docs/superpowers/specs/2026-10-24-sa-jas-v2-master-plan.md` Non-goals, `ROADMAP.md`)
 - [ ] Review: confirm docs/PHASES.md and docs/TASKS.md match docs/agentos, no secrets, no `.env` content, and no em dash or en dash in the added text. (Spec: `AGENTS.md` Law 2, `docs/PHASES.md` Phase 1)
-- [ ] Improvement: add a short "how to pick the next task" note at the top of docs/agentos/TASKS.md that tells an agent to take the first unchecked task in the earliest incomplete phase. (Spec: `docs/PHASES.md` Phase 1)
+- [x] Improvement: add a short "how to pick the next task" note at the top of docs/agentos/TASKS.md that tells an agent to take the first unchecked task in the earliest incomplete phase. (Spec: `docs/PHASES.md` Phase 1)
 
 ## Phase 2: AI core aligned with the current Anthropic API
 

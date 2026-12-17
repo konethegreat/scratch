@@ -16,6 +16,8 @@ This public repository is a clean source snapshot. Original private history is
 preserved separately; it is not included here. Runtime key stores, profile data,
 browser sessions, and generated documents are excluded. See [PUBLICATION.md](PUBLICATION.md).
 
+Ordered phases and open tasks are tracked in [docs/agentos](docs/agentos/); [ROADMAP.md](ROADMAP.md) is historical.
+
 Verified: the unit-test suites (`npm test`: the `@sajas/core` Anthropic layer, the
 server, and the eval checks), a dry-run eval pass, the frontend production build,
 Windows packaging and desktop startup from source and the packaged archive with
